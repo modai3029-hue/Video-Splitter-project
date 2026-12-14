@@ -18,7 +18,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
-            - name: Locate and extract Android project ZIP
+      - name: Locate and extract Android project ZIP
         shell: bash
         run: |
           set -euo pipefail
